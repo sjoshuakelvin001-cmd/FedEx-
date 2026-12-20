@@ -1,0 +1,1 @@
+# Security notes\n\n- Change all example credentials before deployment.\n- Keep `.env` and `data/` private and out of source control.\n- Deploy behind HTTPS with NODE_ENV=production.\n- Use a persistent disk for SQLite and backups.\n- Restrict admin access and use a unique password.\n- Obtain a professional security review before storing sensitive customer information.\n

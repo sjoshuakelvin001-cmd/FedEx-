@@ -1,0 +1,1 @@
+# Changelog\n\n## 1.0.0\n- Public tracking lookup\n- Admin login and session handling\n- Shipment create, edit, delete\n- Shipment event timeline\n- SQLite persistence\n- Responsive customer website\n
